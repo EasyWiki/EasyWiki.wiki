@@ -25,7 +25,7 @@ $ npm run build-css
 ```
 
 # Configuring EasyWiki
-You can find more info on the [config]() page.
+You can find more info on the [configuration](https://github.com/WatcherWhale/EasyWiki/wiki/Configuration) page.
 
 # Configuring pm2 ecosystem
 To configure the pm2 ecosystem we need to open the file `ecosystem.config.js`.
