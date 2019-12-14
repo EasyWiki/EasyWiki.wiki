@@ -10,7 +10,6 @@ services:
     easywiki:
       image: easywiki/easywiki
       restart: always
-      build: .
       ports: 
         - "80:80"
         - "443:443"
